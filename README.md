@@ -71,6 +71,9 @@ Terminal version without the UI: `python brain/chat.py` (type `memories` to list
 - **Body:** see [`body/README.md`](body/README.md). It needs a CUDA GPU (a free Google Colab T4 works):
   `cd body && bash scripts/setup.sh && bash scripts/reproduce.sh`.
 
+> **Note on testing.** The game requires an Apple Silicon Mac (MLX). The Body was developed and reproduced on Google Colab without a Mac, so the full game was tested only on Arisa's Mac; on Linux, the app was checked with a stand-in for the language model.
+
+
 ## Credits
 
 Brain: Qwen2.5-0.5B-Instruct (Qwen team), MLX / mlx-lm (Apple). Body: DreamShaper 8 (Lykon, CreativeML OpenRAIL-M),
