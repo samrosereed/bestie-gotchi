@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Stage 4: LoRA fine-tuning of DreamShaper 8 (about 6 minutes on a T4).
+# Stage 4: LoRA fine-tuning of DreamShaper 8 
 set -euo pipefail
 OUT=${1:-outputs/lora_v3}
 accelerate launch external/diffusers/examples/text_to_image/train_text_to_image_lora.py \
