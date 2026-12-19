@@ -1,0 +1,15 @@
+# Core (generation, training, evaluation). Tested on Google Colab (Python 3.13, CUDA, Tesla T4).
+torch>=2.1
+torchvision>=0.16
+diffusers @ git+https://github.com/huggingface/diffusers@7db8167bea15e9ee2db2dc23d0436ddfa6f719a8
+transformers>=4.40
+accelerate>=0.30
+peft>=0.10
+safetensors>=0.4
+datasets>=2.19          # used by the diffusers LoRA training script (imagefolder loader)
+ftfy
+tensorboard
+Jinja2
+numpy
+pillow
+matplotlib

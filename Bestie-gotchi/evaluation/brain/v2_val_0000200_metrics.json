@@ -1,0 +1,8 @@
+{
+  "model": "v2_val_0000200",
+  "test_examples": 20,
+  "json_validity": 1.0,
+  "schema_validity": 1.0,
+  "mood_accuracy": 1.0,
+  "memory_presence_accuracy": 1.0
+}

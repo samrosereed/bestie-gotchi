@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Training checkpoints
+models/brain_lora/
+
+# Personal memories
+data/brain/memories.json
+
+# Environment variables
+.env
+# Body (image model): generated artifacts
+body/outputs/
+body/external/
+body/mask_preview.png
+*.ckpt

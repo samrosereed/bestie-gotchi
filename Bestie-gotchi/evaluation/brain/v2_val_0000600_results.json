@@ -1,0 +1,402 @@
+[
+  {
+    "user": "I turned off the lamp so you can sleep.",
+    "expected": {
+      "reply": "Thanks, bestie. With the lamp off, I can drift away.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"The lamp is closing... time for sleep.\", \"mood\": \"sleepy\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "The lamp is closing... time for sleep.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "My favorite color is green.",
+    "expected": {
+      "reply": "green is such a cute color, bestie!",
+      "mood": "happy",
+      "memory": "User's favorite color is green.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Now I know something new about you! ♡\", \"mood\": \"happy\", \"memory\": \"User's favorite color is green.\", \"scene\": null}",
+    "predicted": {
+      "reply": "Now I know something new about you! ♡",
+      "mood": "happy",
+      "memory": "User's favorite color is green.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "My favorite color is yellow.",
+    "expected": {
+      "reply": "yellow is such a cute color, bestie!",
+      "mood": "happy",
+      "memory": "User's favorite color is yellow.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Now I know something new about you! ♡\", \"mood\": \"happy\", \"memory\": \"User's favorite color is yellow.\", \"scene\": null}",
+    "predicted": {
+      "reply": "Now I know something new about you! ♡",
+      "mood": "happy",
+      "memory": "User's favorite color is yellow.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "We cannot go to the playground today.",
+    "expected": {
+      "reply": "Aww, no the playground today? Maybe next time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Aww, let's try again another time!\", \"mood\": \"sulky\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "Aww, let's try again another time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "We cannot go to the garden today.",
+    "expected": {
+      "reply": "Aww, no the garden today? Maybe next time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Aww, let's try again another time!\", \"mood\": \"sulky\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "Aww, let's try again another time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I reached my goal of saving money!",
+    "expected": {
+      "reply": "YESSS!! You did it: saving money! 🎉",
+      "mood": "excited",
+      "memory": "User reached their goal of saving money.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"OMG!! I'm so proud of you! 🎉\", \"mood\": \"excited\", \"memory\": \"User reached their goal.\", \"scene\": null}",
+    "predicted": {
+      "reply": "OMG!! I'm so proud of you! 🎉",
+      "mood": "excited",
+      "memory": "User reached their goal.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "We cannot go to the beach today.",
+    "expected": {
+      "reply": "Aww, no the beach today? Maybe next time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Aww, let's try again another time!\", \"mood\": \"sulky\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "Aww, let's try again another time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "We cannot go to the park today.",
+    "expected": {
+      "reply": "Aww, no the park today? Maybe next time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Aww, let's try again another time!\", \"mood\": \"sulky\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "Aww, let's try again another time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I turned off the radio so you can sleep.",
+    "expected": {
+      "reply": "Thanks, bestie. With the radio off, I can drift away.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"The radio is aww, but it's okay.\", \"mood\": \"sleepy\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "The radio is aww, but it's okay.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I reached my goal of finishing a puzzle!",
+    "expected": {
+      "reply": "YESSS!! You did it: finishing a puzzle! 🎉",
+      "mood": "excited",
+      "memory": "User reached their goal of finishing a puzzle.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"AHHH bestie! That's amazing news!\", \"mood\": \"excited\", \"memory\": \"User reached their goal.\", \"scene\": null}",
+    "predicted": {
+      "reply": "AHHH bestie! That's amazing news!",
+      "mood": "excited",
+      "memory": "User reached their goal.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I reached my goal of cooking dinner!",
+    "expected": {
+      "reply": "YESSS!! You did it: cooking dinner! 🎉",
+      "mood": "excited",
+      "memory": "User reached their goal of cooking dinner.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"AHHH bestie! That's amazing news!\", \"mood\": \"excited\", \"memory\": \"User reached their goal.\", \"scene\": null}",
+    "predicted": {
+      "reply": "AHHH bestie! That's amazing news!",
+      "mood": "excited",
+      "memory": "User reached their goal.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "My favorite color is pink.",
+    "expected": {
+      "reply": "pink is such a cute color, bestie!",
+      "mood": "happy",
+      "memory": "User's favorite color is pink.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Now I know something new about you! ♡\", \"mood\": \"happy\", \"memory\": \"User's favorite color is pink.\", \"scene\": null}",
+    "predicted": {
+      "reply": "Now I know something new about you! ♡",
+      "mood": "happy",
+      "memory": "User's favorite color is pink.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I reached my goal of running a mile!",
+    "expected": {
+      "reply": "YESSS!! You did it: running a mile! 🎉",
+      "mood": "excited",
+      "memory": "User reached their goal of running a mile.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"AHHH bestie! That's amazing news!\", \"mood\": \"excited\", \"memory\": \"User reached their goal.\", \"scene\": null}",
+    "predicted": {
+      "reply": "AHHH bestie! That's amazing news!",
+      "mood": "excited",
+      "memory": "User reached their goal.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "My favorite color is blue.",
+    "expected": {
+      "reply": "blue is such a cute color, bestie!",
+      "mood": "happy",
+      "memory": "User's favorite color is blue.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Aww, blue! I'll remember that!\", \"mood\": \"happy\", \"memory\": \"User's favorite color is blue.\", \"scene\": null}",
+    "predicted": {
+      "reply": "Aww, blue! I'll remember that!",
+      "mood": "happy",
+      "memory": "User's favorite color is blue.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I turned off the music so you can sleep.",
+    "expected": {
+      "reply": "Thanks, bestie. With the music off, I can drift away.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Aww, let's get some rest together.\", \"mood\": \"sleepy\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "Aww, let's get some rest together.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I reached my goal of reading ten books!",
+    "expected": {
+      "reply": "YESSS!! You did it: reading ten books! 🎉",
+      "mood": "excited",
+      "memory": "User reached their goal of reading ten books.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"AHHH bestie! That's amazing news!\", \"mood\": \"excited\", \"memory\": \"User reached their goal.\", \"scene\": null}",
+    "predicted": {
+      "reply": "AHHH bestie! That's amazing news!",
+      "mood": "excited",
+      "memory": "User reached their goal.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "My favorite color is purple.",
+    "expected": {
+      "reply": "purple is such a cute color, bestie!",
+      "mood": "happy",
+      "memory": "User's favorite color is purple.",
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Now I know something new about you! ♡\", \"mood\": \"happy\", \"memory\": \"User's favorite color is purple.\", \"scene\": null}",
+    "predicted": {
+      "reply": "Now I know something new about you! ♡",
+      "mood": "happy",
+      "memory": "User's favorite color is purple.",
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I turned off the lights so you can sleep.",
+    "expected": {
+      "reply": "Thanks, bestie. With the lights off, I can drift away.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Aww, let's recharge our little batteries.\", \"mood\": \"sleepy\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "Aww, let's recharge our little batteries.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I turned off the TV so you can sleep.",
+    "expected": {
+      "reply": "Thanks, bestie. With the TV off, I can drift away.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"The TV is my eyes, but it's okay.\", \"mood\": \"sleepy\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "The TV is my eyes, but it's okay.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "We cannot go to the lake today.",
+    "expected": {
+      "reply": "Aww, no the lake today? Maybe next time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\"reply\": \"Aww, let's try again another time!\", \"mood\": \"sulky\", \"memory\": null, \"scene\": null}",
+    "predicted": {
+      "reply": "Aww, let's try again another time!",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": true
+  }
+]

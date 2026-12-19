@@ -1,0 +1,925 @@
+{
+ "moods": [
+  "happy",
+  "excited",
+  "sulky",
+  "sleepy"
+ ],
+ "face_box": [
+  0.45,
+  0.45,
+  0.7,
+  0.4
+ ],
+ "results": [
+  {
+   "name": "base",
+   "n_images": 40,
+   "summary": {
+    "DINO": [
+     0.7334788531064987,
+     0.7197974329441785,
+     0.7469851475581527
+    ],
+    "CLIP-I": [
+     0.8165812134742737,
+     0.8078925035148858,
+     0.8253162171319127
+    ],
+    "CLIP-T": [
+     0.21026641130447388,
+     0.20548815798945724,
+     0.21517471159808338
+    ],
+    "mood_acc": [
+     0.45,
+     0.3,
+     0.6
+    ],
+    "face_acc": [
+     0.45,
+     0.3,
+     0.6
+    ],
+    "memorize": [
+     0.7857242211699486,
+     0.7712387380748987,
+     0.8001089657843113
+    ],
+    "diversity": [
+     0.238867849111557,
+     0.2199610471725464,
+     0.2598109841346741
+    ]
+   },
+   "per_mood": {
+    "happy": {
+     "DINO": 0.7430965900421143,
+     "CLIP-I": 0.8262254595756531,
+     "CLIP-T": 0.21455085277557373,
+     "mood_acc": 1.0,
+     "face_acc": 1.0,
+     "memorize": 0.795807957649231
+    },
+    "excited": {
+     "DINO": 0.7389756441116333,
+     "CLIP-I": 0.8162318468093872,
+     "CLIP-T": 0.20912468433380127,
+     "mood_acc": 0.0,
+     "face_acc": 0.1,
+     "memorize": 0.7979421019554138
+    },
+    "sulky": {
+     "DINO": 0.7453864812850952,
+     "CLIP-I": 0.8110195994377136,
+     "CLIP-T": 0.21788296103477478,
+     "mood_acc": 0.5,
+     "face_acc": 0.4,
+     "memorize": 0.7896875143051147
+    },
+    "sleepy": {
+     "DINO": 0.70645672082901,
+     "CLIP-I": 0.8128479719161987,
+     "CLIP-T": 0.19950716197490692,
+     "mood_acc": 0.3,
+     "face_acc": 0.3,
+     "memorize": 0.7594593167304993
+    }
+   },
+   "confusion": [
+    [
+     10,
+     0,
+     0,
+     0
+    ],
+    [
+     9,
+     1,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     4,
+     1
+    ],
+    [
+     7,
+     0,
+     0,
+     3
+    ]
+   ],
+   "nn_pairs": [
+    [
+     "eval_v3/base/happy_seed11.png",
+     "dataset/train/excited_01.png",
+     0.7518457174301147
+    ],
+    [
+     "eval_v3/base/happy_seed22.png",
+     "dataset/train/happy_02.png",
+     0.7610371708869934
+    ],
+    [
+     "eval_v3/base/happy_seed33.png",
+     "dataset/train/excited_01.png",
+     0.7419319748878479
+    ],
+    [
+     "eval_v3/base/happy_seed44.png",
+     "dataset/train/excited_01.png",
+     0.8403550386428833
+    ],
+    [
+     "eval_v3/base/happy_seed55.png",
+     "dataset/train/happy_02.png",
+     0.8402484655380249
+    ],
+    [
+     "eval_v3/base/happy_seed66.png",
+     "dataset/train/excited_01.png",
+     0.8369780778884888
+    ],
+    [
+     "eval_v3/base/happy_seed77.png",
+     "dataset/train/happy_02.png",
+     0.8122507333755493
+    ],
+    [
+     "eval_v3/base/happy_seed88.png",
+     "dataset/train/happy_01.png",
+     0.7357876896858215
+    ],
+    [
+     "eval_v3/base/happy_seed99.png",
+     "dataset/train/excited_01.png",
+     0.8592273592948914
+    ],
+    [
+     "eval_v3/base/happy_seed110.png",
+     "dataset/train/excited_01.png",
+     0.7784173488616943
+    ],
+    [
+     "eval_v3/base/excited_seed11.png",
+     "dataset/train/excited_01.png",
+     0.7104631662368774
+    ],
+    [
+     "eval_v3/base/excited_seed22.png",
+     "dataset/train/excited_01.png",
+     0.8353687524795532
+    ],
+    [
+     "eval_v3/base/excited_seed33.png",
+     "dataset/train/excited_04.png",
+     0.7097391486167908
+    ],
+    [
+     "eval_v3/base/excited_seed44.png",
+     "dataset/train/happy_02.png",
+     0.8813430666923523
+    ],
+    [
+     "eval_v3/base/excited_seed55.png",
+     "dataset/train/excited_01.png",
+     0.8506561517715454
+    ],
+    [
+     "eval_v3/base/excited_seed66.png",
+     "dataset/train/excited_01.png",
+     0.7836943864822388
+    ],
+    [
+     "eval_v3/base/excited_seed77.png",
+     "dataset/train/excited_01.png",
+     0.7719190120697021
+    ],
+    [
+     "eval_v3/base/excited_seed88.png",
+     "dataset/train/happy_02.png",
+     0.7861700057983398
+    ],
+    [
+     "eval_v3/base/excited_seed99.png",
+     "dataset/train/excited_01.png",
+     0.8456743955612183
+    ],
+    [
+     "eval_v3/base/excited_seed110.png",
+     "dataset/train/excited_01.png",
+     0.8043928742408752
+    ],
+    [
+     "eval_v3/base/sulky_seed11.png",
+     "dataset/train/excited_01.png",
+     0.726136326789856
+    ],
+    [
+     "eval_v3/base/sulky_seed22.png",
+     "dataset/train/excited_01.png",
+     0.8272166848182678
+    ],
+    [
+     "eval_v3/base/sulky_seed33.png",
+     "dataset/train/excited_01.png",
+     0.7707971334457397
+    ],
+    [
+     "eval_v3/base/sulky_seed44.png",
+     "dataset/train/excited_01.png",
+     0.8076137900352478
+    ],
+    [
+     "eval_v3/base/sulky_seed55.png",
+     "dataset/train/excited_01.png",
+     0.8335176706314087
+    ],
+    [
+     "eval_v3/base/sulky_seed66.png",
+     "dataset/train/excited_01.png",
+     0.7481124401092529
+    ],
+    [
+     "eval_v3/base/sulky_seed77.png",
+     "dataset/train/happy_02.png",
+     0.7997867465019226
+    ],
+    [
+     "eval_v3/base/sulky_seed88.png",
+     "dataset/train/happy_02.png",
+     0.792098879814148
+    ],
+    [
+     "eval_v3/base/sulky_seed99.png",
+     "dataset/train/excited_01.png",
+     0.8034282922744751
+    ],
+    [
+     "eval_v3/base/sulky_seed110.png",
+     "dataset/train/excited_01.png",
+     0.7881674766540527
+    ],
+    [
+     "eval_v3/base/sleepy_seed11.png",
+     "dataset/train/excited_01.png",
+     0.779728889465332
+    ],
+    [
+     "eval_v3/base/sleepy_seed22.png",
+     "dataset/train/sleepy_01.png",
+     0.7637653350830078
+    ],
+    [
+     "eval_v3/base/sleepy_seed33.png",
+     "dataset/train/sleepy_01.png",
+     0.6767592430114746
+    ],
+    [
+     "eval_v3/base/sleepy_seed44.png",
+     "dataset/train/sleepy_01.png",
+     0.7805724143981934
+    ],
+    [
+     "eval_v3/base/sleepy_seed55.png",
+     "dataset/train/sleepy_01.png",
+     0.7302498817443848
+    ],
+    [
+     "eval_v3/base/sleepy_seed66.png",
+     "dataset/train/sleepy_01.png",
+     0.719903826713562
+    ],
+    [
+     "eval_v3/base/sleepy_seed77.png",
+     "dataset/train/excited_02.png",
+     0.7885891795158386
+    ],
+    [
+     "eval_v3/base/sleepy_seed88.png",
+     "dataset/train/sleepy_01.png",
+     0.738410472869873
+    ],
+    [
+     "eval_v3/base/sleepy_seed99.png",
+     "dataset/train/sleepy_01.png",
+     0.8250946998596191
+    ],
+    [
+     "eval_v3/base/sleepy_seed110.png",
+     "dataset/train/sleepy_01.png",
+     0.7915189266204834
+    ]
+   ]
+  },
+  {
+   "name": "step500",
+   "n_images": 40,
+   "summary": {
+    "DINO": [
+     0.8872818619012832,
+     0.8798231696337461,
+     0.8944396244361997
+    ],
+    "CLIP-I": [
+     0.930911922454834,
+     0.9250596848875284,
+     0.9362498741224409
+    ],
+    "CLIP-T": [
+     0.2179185099899769,
+     0.21334339540451763,
+     0.2231274073384702
+    ],
+    "mood_acc": [
+     0.5,
+     0.35,
+     0.65
+    ],
+    "face_acc": [
+     0.5,
+     0.35,
+     0.675
+    ],
+    "memorize": [
+     0.9334124311804771,
+     0.9264121697843075,
+     0.9402486354857683
+    ],
+    "diversity": [
+     0.08506603538990021,
+     0.06798940896987915,
+     0.10430741310119629
+    ]
+   },
+   "per_mood": {
+    "happy": {
+     "DINO": 0.9005754590034485,
+     "CLIP-I": 0.9468151926994324,
+     "CLIP-T": 0.21272988617420197,
+     "mood_acc": 1.0,
+     "face_acc": 1.0,
+     "memorize": 0.9459291696548462
+    },
+    "excited": {
+     "DINO": 0.8772646188735962,
+     "CLIP-I": 0.9213961362838745,
+     "CLIP-T": 0.21697619557380676,
+     "mood_acc": 0.0,
+     "face_acc": 0.2,
+     "memorize": 0.9214736819267273
+    },
+    "sulky": {
+     "DINO": 0.8868148922920227,
+     "CLIP-I": 0.9152897000312805,
+     "CLIP-T": 0.23781244456768036,
+     "mood_acc": 1.0,
+     "face_acc": 0.8,
+     "memorize": 0.9352666735649109
+    },
+    "sleepy": {
+     "DINO": 0.8844725489616394,
+     "CLIP-I": 0.9401466250419617,
+     "CLIP-T": 0.20415548980236053,
+     "mood_acc": 0.0,
+     "face_acc": 0.0,
+     "memorize": 0.9309802055358887
+    }
+   },
+   "confusion": [
+    [
+     10,
+     0,
+     0,
+     0
+    ],
+    [
+     8,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     8,
+     0
+    ],
+    [
+     8,
+     0,
+     2,
+     0
+    ]
+   ],
+   "nn_pairs": [
+    [
+     "eval_v3/step500/happy_seed11.png",
+     "dataset/train/sulky_02.png",
+     0.9444763660430908
+    ],
+    [
+     "eval_v3/step500/happy_seed22.png",
+     "dataset/train/sulky_02.png",
+     0.9249584674835205
+    ],
+    [
+     "eval_v3/step500/happy_seed33.png",
+     "dataset/train/sulky_04.png",
+     0.9190921187400818
+    ],
+    [
+     "eval_v3/step500/happy_seed44.png",
+     "dataset/train/happy_02.png",
+     0.960300862789154
+    ],
+    [
+     "eval_v3/step500/happy_seed55.png",
+     "dataset/train/happy_03.png",
+     0.9562733173370361
+    ],
+    [
+     "eval_v3/step500/happy_seed66.png",
+     "dataset/train/sulky_02.png",
+     0.9366768598556519
+    ],
+    [
+     "eval_v3/step500/happy_seed77.png",
+     "dataset/train/happy_01.png",
+     0.9638218879699707
+    ],
+    [
+     "eval_v3/step500/happy_seed88.png",
+     "dataset/train/happy_03.png",
+     0.9523751735687256
+    ],
+    [
+     "eval_v3/step500/happy_seed99.png",
+     "dataset/train/happy_04.png",
+     0.9496246576309204
+    ],
+    [
+     "eval_v3/step500/happy_seed110.png",
+     "dataset/train/sulky_04.png",
+     0.9516913890838623
+    ],
+    [
+     "eval_v3/step500/excited_seed11.png",
+     "dataset/train/excited_04.png",
+     0.9034568071365356
+    ],
+    [
+     "eval_v3/step500/excited_seed22.png",
+     "dataset/train/excited_01.png",
+     0.9246618747711182
+    ],
+    [
+     "eval_v3/step500/excited_seed33.png",
+     "dataset/train/excited_04.png",
+     0.9170957803726196
+    ],
+    [
+     "eval_v3/step500/excited_seed44.png",
+     "dataset/train/sulky_04.png",
+     0.9417600631713867
+    ],
+    [
+     "eval_v3/step500/excited_seed55.png",
+     "dataset/train/sulky_04.png",
+     0.9344672560691833
+    ],
+    [
+     "eval_v3/step500/excited_seed66.png",
+     "dataset/train/excited_01.png",
+     0.9326518177986145
+    ],
+    [
+     "eval_v3/step500/excited_seed77.png",
+     "dataset/train/excited_01.png",
+     0.9201966524124146
+    ],
+    [
+     "eval_v3/step500/excited_seed88.png",
+     "dataset/train/sulky_04.png",
+     0.9177489280700684
+    ],
+    [
+     "eval_v3/step500/excited_seed99.png",
+     "dataset/train/excited_01.png",
+     0.9476144909858704
+    ],
+    [
+     "eval_v3/step500/excited_seed110.png",
+     "dataset/train/excited_04.png",
+     0.8750829696655273
+    ],
+    [
+     "eval_v3/step500/sulky_seed11.png",
+     "dataset/train/sulky_04.png",
+     0.961018443107605
+    ],
+    [
+     "eval_v3/step500/sulky_seed22.png",
+     "dataset/train/sulky_04.png",
+     0.9171169996261597
+    ],
+    [
+     "eval_v3/step500/sulky_seed33.png",
+     "dataset/train/sulky_03.png",
+     0.8861918449401855
+    ],
+    [
+     "eval_v3/step500/sulky_seed44.png",
+     "dataset/train/sleepy_03.png",
+     0.9426850080490112
+    ],
+    [
+     "eval_v3/step500/sulky_seed55.png",
+     "dataset/train/sleepy_03.png",
+     0.9395368099212646
+    ],
+    [
+     "eval_v3/step500/sulky_seed66.png",
+     "dataset/train/sulky_04.png",
+     0.9401205778121948
+    ],
+    [
+     "eval_v3/step500/sulky_seed77.png",
+     "dataset/train/sulky_04.png",
+     0.9574236273765564
+    ],
+    [
+     "eval_v3/step500/sulky_seed88.png",
+     "dataset/train/happy_04.png",
+     0.9360659122467041
+    ],
+    [
+     "eval_v3/step500/sulky_seed99.png",
+     "dataset/train/sulky_02.png",
+     0.9385918974876404
+    ],
+    [
+     "eval_v3/step500/sulky_seed110.png",
+     "dataset/train/sulky_04.png",
+     0.9339160919189453
+    ],
+    [
+     "eval_v3/step500/sleepy_seed11.png",
+     "dataset/train/happy_04.png",
+     0.9478664398193359
+    ],
+    [
+     "eval_v3/step500/sleepy_seed22.png",
+     "dataset/train/sleepy_03.png",
+     0.8806460499763489
+    ],
+    [
+     "eval_v3/step500/sleepy_seed33.png",
+     "dataset/train/sleepy_01.png",
+     0.9627882838249207
+    ],
+    [
+     "eval_v3/step500/sleepy_seed44.png",
+     "dataset/train/sleepy_02.png",
+     0.942137598991394
+    ],
+    [
+     "eval_v3/step500/sleepy_seed55.png",
+     "dataset/train/sleepy_01.png",
+     0.9445149898529053
+    ],
+    [
+     "eval_v3/step500/sleepy_seed66.png",
+     "dataset/train/happy_01.png",
+     0.9019938111305237
+    ],
+    [
+     "eval_v3/step500/sleepy_seed77.png",
+     "dataset/train/happy_02.png",
+     0.9583653807640076
+    ],
+    [
+     "eval_v3/step500/sleepy_seed88.png",
+     "dataset/train/sleepy_02.png",
+     0.9320108294487
+    ],
+    [
+     "eval_v3/step500/sleepy_seed99.png",
+     "dataset/train/sulky_02.png",
+     0.9012128114700317
+    ],
+    [
+     "eval_v3/step500/sleepy_seed110.png",
+     "dataset/train/happy_04.png",
+     0.9382660984992981
+    ]
+   ]
+  },
+  {
+   "name": "step1000",
+   "n_images": 40,
+   "summary": {
+    "DINO": [
+     0.8770722687244416,
+     0.8696470720693469,
+     0.8839755545556546
+    ],
+    "CLIP-I": [
+     0.9240905657410622,
+     0.915988073721528,
+     0.9315576880797743
+    ],
+    "CLIP-T": [
+     0.22833781205117704,
+     0.2222966149635613,
+     0.23459009286016225
+    ],
+    "mood_acc": [
+     0.5,
+     0.35,
+     0.65
+    ],
+    "face_acc": [
+     0.5,
+     0.35,
+     0.65
+    ],
+    "memorize": [
+     0.9192858055233956,
+     0.9111229327321053,
+     0.9272955269739032
+    ],
+    "diversity": [
+     0.06661735475063324,
+     0.05361151695251465,
+     0.07475221157073975
+    ]
+   },
+   "per_mood": {
+    "happy": {
+     "DINO": 0.884005069732666,
+     "CLIP-I": 0.9491151571273804,
+     "CLIP-T": 0.22453650832176208,
+     "mood_acc": 1.0,
+     "face_acc": 1.0,
+     "memorize": 0.9292854070663452
+    },
+    "excited": {
+     "DINO": 0.8671649098396301,
+     "CLIP-I": 0.9175341725349426,
+     "CLIP-T": 0.2255583554506302,
+     "mood_acc": 0.0,
+     "face_acc": 0.1,
+     "memorize": 0.9031797647476196
+    },
+    "sulky": {
+     "DINO": 0.8746304512023926,
+     "CLIP-I": 0.8938997387886047,
+     "CLIP-T": 0.25629210472106934,
+     "mood_acc": 1.0,
+     "face_acc": 0.9,
+     "memorize": 0.9230868220329285
+    },
+    "sleepy": {
+     "DINO": 0.8824887275695801,
+     "CLIP-I": 0.9358131289482117,
+     "CLIP-T": 0.20696429908275604,
+     "mood_acc": 0.0,
+     "face_acc": 0.0,
+     "memorize": 0.9215912818908691
+    }
+   },
+   "confusion": [
+    [
+     10,
+     0,
+     0,
+     0
+    ],
+    [
+     9,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     9,
+     0
+    ],
+    [
+     8,
+     0,
+     2,
+     0
+    ]
+   ],
+   "nn_pairs": [
+    [
+     "eval_v3/step1000/happy_seed11.png",
+     "dataset/train/happy_03.png",
+     0.930087685585022
+    ],
+    [
+     "eval_v3/step1000/happy_seed22.png",
+     "dataset/train/happy_03.png",
+     0.9124661684036255
+    ],
+    [
+     "eval_v3/step1000/happy_seed33.png",
+     "dataset/train/sulky_01.png",
+     0.9238086938858032
+    ],
+    [
+     "eval_v3/step1000/happy_seed44.png",
+     "dataset/train/happy_03.png",
+     0.9156272411346436
+    ],
+    [
+     "eval_v3/step1000/happy_seed55.png",
+     "dataset/train/happy_03.png",
+     0.9662210941314697
+    ],
+    [
+     "eval_v3/step1000/happy_seed66.png",
+     "dataset/train/sulky_02.png",
+     0.9090046882629395
+    ],
+    [
+     "eval_v3/step1000/happy_seed77.png",
+     "dataset/train/sulky_01.png",
+     0.9461216926574707
+    ],
+    [
+     "eval_v3/step1000/happy_seed88.png",
+     "dataset/train/happy_03.png",
+     0.9120050668716431
+    ],
+    [
+     "eval_v3/step1000/happy_seed99.png",
+     "dataset/train/happy_03.png",
+     0.9476836919784546
+    ],
+    [
+     "eval_v3/step1000/happy_seed110.png",
+     "dataset/train/sulky_02.png",
+     0.9298283457756042
+    ],
+    [
+     "eval_v3/step1000/excited_seed11.png",
+     "dataset/train/excited_01.png",
+     0.9209131598472595
+    ],
+    [
+     "eval_v3/step1000/excited_seed22.png",
+     "dataset/train/sulky_01.png",
+     0.9108914136886597
+    ],
+    [
+     "eval_v3/step1000/excited_seed33.png",
+     "dataset/train/sulky_04.png",
+     0.865570068359375
+    ],
+    [
+     "eval_v3/step1000/excited_seed44.png",
+     "dataset/train/sulky_04.png",
+     0.936582088470459
+    ],
+    [
+     "eval_v3/step1000/excited_seed55.png",
+     "dataset/train/excited_01.png",
+     0.9008461833000183
+    ],
+    [
+     "eval_v3/step1000/excited_seed66.png",
+     "dataset/train/excited_01.png",
+     0.9578061103820801
+    ],
+    [
+     "eval_v3/step1000/excited_seed77.png",
+     "dataset/train/sulky_01.png",
+     0.8782153129577637
+    ],
+    [
+     "eval_v3/step1000/excited_seed88.png",
+     "dataset/train/sulky_04.png",
+     0.8673168420791626
+    ],
+    [
+     "eval_v3/step1000/excited_seed99.png",
+     "dataset/train/sulky_01.png",
+     0.8806325197219849
+    ],
+    [
+     "eval_v3/step1000/excited_seed110.png",
+     "dataset/train/sulky_04.png",
+     0.9130234718322754
+    ],
+    [
+     "eval_v3/step1000/sulky_seed11.png",
+     "dataset/train/sulky_04.png",
+     0.9336296319961548
+    ],
+    [
+     "eval_v3/step1000/sulky_seed22.png",
+     "dataset/train/sulky_04.png",
+     0.933841347694397
+    ],
+    [
+     "eval_v3/step1000/sulky_seed33.png",
+     "dataset/train/sulky_04.png",
+     0.927374005317688
+    ],
+    [
+     "eval_v3/step1000/sulky_seed44.png",
+     "dataset/train/sulky_04.png",
+     0.9422433376312256
+    ],
+    [
+     "eval_v3/step1000/sulky_seed55.png",
+     "dataset/train/sulky_04.png",
+     0.9263227581977844
+    ],
+    [
+     "eval_v3/step1000/sulky_seed66.png",
+     "dataset/train/sulky_02.png",
+     0.8842785358428955
+    ],
+    [
+     "eval_v3/step1000/sulky_seed77.png",
+     "dataset/train/sulky_01.png",
+     0.9447829723358154
+    ],
+    [
+     "eval_v3/step1000/sulky_seed88.png",
+     "dataset/train/sulky_01.png",
+     0.848936915397644
+    ],
+    [
+     "eval_v3/step1000/sulky_seed99.png",
+     "dataset/train/sulky_04.png",
+     0.948623776435852
+    ],
+    [
+     "eval_v3/step1000/sulky_seed110.png",
+     "dataset/train/sulky_04.png",
+     0.9408352971076965
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed11.png",
+     "dataset/train/sleepy_03.png",
+     0.9155920743942261
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed22.png",
+     "dataset/train/sleepy_03.png",
+     0.9205598831176758
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed33.png",
+     "dataset/train/happy_03.png",
+     0.9025901556015015
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed44.png",
+     "dataset/train/happy_03.png",
+     0.9325395822525024
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed55.png",
+     "dataset/train/happy_03.png",
+     0.9212744235992432
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed66.png",
+     "dataset/train/happy_04.png",
+     0.9215555191040039
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed77.png",
+     "dataset/train/happy_04.png",
+     0.9473103284835815
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed88.png",
+     "dataset/train/sleepy_01.png",
+     0.9126207828521729
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed99.png",
+     "dataset/train/happy_02.png",
+     0.9390555620193481
+    ],
+    [
+     "eval_v3/step1000/sleepy_seed110.png",
+     "dataset/train/sleepy_03.png",
+     0.9028137922286987
+    ]
+   ]
+  }
+ ]
+}

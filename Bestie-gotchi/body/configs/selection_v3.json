@@ -1,0 +1,47 @@
+{
+  "description": "Hand-picked inpainting variants for the final (v3) dataset: 4 training + 1 held-out reference per mood. Seeds refer to filenames <mood>_inp_seed<NNN>.png produced by src/make_variants_inpaint.py.",
+  "filename_pattern": "{mood}_inp_seed{seed:03d}.png",
+  "train_per_mood": 4,
+  "moods": {
+    "happy": {
+      "folder": "outputs/variants/happy",
+      "train": [
+        1,
+        6,
+        19,
+        22
+      ],
+      "reference": 20
+    },
+    "excited": {
+      "folder": "outputs/variants/excited",
+      "train": [
+        3,
+        28,
+        33,
+        35
+      ],
+      "reference": 39
+    },
+    "sulky": {
+      "folder": "outputs/variants/sulky",
+      "train": [
+        11,
+        19,
+        20,
+        30
+      ],
+      "reference": 28
+    },
+    "sleepy": {
+      "folder": "outputs/variants_sleepy/g10/sleepy",
+      "train": [
+        10,
+        22,
+        31,
+        32
+      ],
+      "reference": 46
+    }
+  }
+}

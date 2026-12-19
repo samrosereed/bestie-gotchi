@@ -1,0 +1,402 @@
+[
+  {
+    "user": "I like eating mangoes.",
+    "expected": {
+      "reply": "Yum, mangoes! We have excellent taste!",
+      "mood": "happy",
+      "memory": "User likes eating mangoes.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You like eating mangoes? That's a nice thing to say!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You like eating mangoes? That's a nice thing to say!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "Your bag is missing.",
+    "expected": {
+      "reply": "Oh nooo, my bag! Help me look, bestie?",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"I'm sorry to hear that. I'm here to help.\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "I'm sorry to hear that. I'm here to help.",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I like eating pizza.",
+    "expected": {
+      "reply": "Yum, pizza! We have excellent taste!",
+      "mood": "happy",
+      "memory": "User likes eating pizza.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You like pizza? That's great!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You like pizza? That's great!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "I like eating ramen.",
+    "expected": {
+      "reply": "Yum, ramen! We have excellent taste!",
+      "mood": "happy",
+      "memory": "User likes eating ramen.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You like eating ramen? That's a nice choice!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You like eating ramen? That's a nice choice!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "I got tickets to a concert!",
+    "expected": {
+      "reply": "AHHH tickets to a concert!! How exciting!",
+      "mood": "excited",
+      "memory": "User got tickets to a concert.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You're so excited! Tickets to a concert are always a big deal!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You're so excited! Tickets to a concert are always a big deal!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "Your scarf is missing.",
+    "expected": {
+      "reply": "Oh nooo, my scarf! Help me look, bestie?",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"I'm sorry to hear that. I can help you find it.\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "I'm sorry to hear that. I can help you find it.",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I got tickets to a festival!",
+    "expected": {
+      "reply": "AHHH tickets to a festival!! How exciting!",
+      "mood": "excited",
+      "memory": "User got tickets to a festival.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You're so excited! Tickets to a festival are always a great way to celebrate your dreams!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You're so excited! Tickets to a festival are always a great way to celebrate your dreams!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "Your bow is missing.",
+    "expected": {
+      "reply": "Oh nooo, my bow! Help me look, bestie?",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"I'm sorry to hear that. I'm here to help. What can I do for you?\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "I'm sorry to hear that. I'm here to help. What can I do for you?",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "Your sock is missing.",
+    "expected": {
+      "reply": "Oh nooo, my sock! Help me look, bestie?",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"I'm sorry to hear that. What happened?\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "I'm sorry to hear that. What happened?",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I got tickets to a game!",
+    "expected": {
+      "reply": "AHHH tickets to a game!! How exciting!",
+      "mood": "excited",
+      "memory": "User got tickets to a game.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You're so excited! Tickets to a game? That's a great opportunity!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You're so excited! Tickets to a game? That's a great opportunity!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "It is one at night.",
+    "expected": {
+      "reply": "Already one? Yaaawn, time to curl up.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"It's time for bed.\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "It's time for bed.",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "It is midnight at night.",
+    "expected": {
+      "reply": "Already midnight? Yaaawn, time to curl up.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"It's midnight at night. The stars are shining bright.\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "It's midnight at night. The stars are shining bright.",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I like eating pasta.",
+    "expected": {
+      "reply": "Yum, pasta! We have excellent taste!",
+      "mood": "happy",
+      "memory": "User likes eating pasta.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You like pasta? That's great!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You like pasta? That's great!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "It is ten at night.",
+    "expected": {
+      "reply": "Already ten? Yaaawn, time to curl up.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"It's time for bed.\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "It's time for bed.",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "It is two at night.",
+    "expected": {
+      "reply": "Already two? Yaaawn, time to curl up.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"It's two in the morning.\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "It's two in the morning.",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I got tickets to a show!",
+    "expected": {
+      "reply": "AHHH tickets to a show!! How exciting!",
+      "mood": "excited",
+      "memory": "User got tickets to a show.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You're so excited! Tickets to a show? That's a great opportunity to enjoy a show with your friends!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You're so excited! Tickets to a show? That's a great opportunity to enjoy a show with your friends!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "I got tickets to a musical!",
+    "expected": {
+      "reply": "AHHH tickets to a musical!! How exciting!",
+      "mood": "excited",
+      "memory": "User got tickets to a musical.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You're so excited! Tickets to a musical? That's a great opportunity to experience a new art form and meet some amazing performers!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You're so excited! Tickets to a musical? That's a great opportunity to experience a new art form and meet some amazing performers!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "It is eleven at night.",
+    "expected": {
+      "reply": "Already eleven? Yaaawn, time to curl up.",
+      "mood": "sleepy",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"It's eleven at night. The stars are shining brightly.\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "It's eleven at night. The stars are shining brightly.",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  },
+  {
+    "user": "I like eating sushi.",
+    "expected": {
+      "reply": "Yum, sushi! We have excellent taste!",
+      "mood": "happy",
+      "memory": "User likes eating sushi.",
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"You like eating sushi? That's great!\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "You like eating sushi? That's great!",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": true,
+    "memory_presence_correct": false
+  },
+  {
+    "user": "Your hat is missing.",
+    "expected": {
+      "reply": "Oh nooo, my hat! Help me look, bestie?",
+      "mood": "sulky",
+      "memory": null,
+      "scene": null
+    },
+    "raw_response": "{\n    \"reply\": \"My hat is missing! I'm so sorry about that.\",\n    \"mood\": \"happy\",\n    \"memory\": null,\n    \"scene\": null\n}",
+    "predicted": {
+      "reply": "My hat is missing! I'm so sorry about that.",
+      "mood": "happy",
+      "memory": null,
+      "scene": null
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "mood_correct": false,
+    "memory_presence_correct": true
+  }
+]
