@@ -1,8 +1,8 @@
 # Bestie-gotchi Body (image model)
 
-LoRA fine-tuning of Stable Diffusion (DreamShaper 8) to draw **one original character consistently in four moods**
+LoRA fine-tuning of Stable Diffusion (DreamShaper 8) to draw one original character consistently in four moods
 (happy, excited, sulky, sleepy) for *Bestie-gotchi*, an AI virtual pet. A separate language model (the "Brain",
-built by my project partner) chooses the mood; this repository contains the image model (the "Body"), its data
+built by Arisa my project partner) chooses the mood; this repository contains the image model (the "Body"), its data
 pipeline, and a controlled evaluation against the untrained base model. The game app that joins the Brain and the
 Body is in [`../app`](../app); the final mood images it shows are in [`../assets/moods`](../assets/moods).
 
@@ -23,11 +23,6 @@ Body is in [`../app`](../app); the final mood images it shows are in [`../assets
 | Mood accuracy (face crop) | 0.425 | 0.450 | **0.500** |
 | Diversity (higher = more varied) | **0.239** | 0.085 | 0.067 |
 
-- The LoRA learned the character: identity similarity rose well outside the confidence intervals.
-- Moods improved unevenly: sulky face accuracy 0.4 -> 0.9, excited 1.0, sleepy 0.4 -> 0.0.
-- Judge sensitivity check: with neutral mood wording, happy and excited swap (CLIP cannot separate them on this
-  character); sulky, sleepy and overall accuracy are unchanged.
-- Consistency came at the cost of diversity, because every training image shares one inpainted body.
 
 Full tables and figures: [`results/v3/`](results/v3). The written report describes the methods and analysis in detail.
 
@@ -98,7 +93,7 @@ bash scripts/reproduce.sh     # train (stage 4), generate evaluation images (5),
 ```
 
 Results appear in `outputs/results/v3/summary.md` and `outputs/results/v3_neutral/` (sensitivity check).
-Seeds are fixed (`config.EVAL_SEEDS`, training seed 42), so regenerated images match up to GPU nondeterminism.
+Seeds are fixed (`config.EVAL_SEEDS`, training seed 42).
 
 **Full pipeline (from scratch):**
 
@@ -124,22 +119,12 @@ To generate images with it on a GPU (from the `body/` folder, after `bash script
 python src/make_eval_grid.py --out outputs/eval/step1000 --lora models/lora_v3_step1000
 ```
 
-In your own code:
-
-```python
-from diffusers import StableDiffusionPipeline
-import torch
-pipe = StableDiffusionPipeline.from_pretrained("Lykon/dreamshaper-8", torch_dtype=torch.float16).to("cuda")
-pipe.load_lora_weights("models/lora_v3_step1000")
-image = pipe("bgotchi, kawaii chibi mascot, ..., sulky angry face, furrowed eyebrows",
-             num_inference_steps=25, guidance_scale=7.0).images[0]
-```
 
 ## Key settings (all in `src/config.py` and `scripts/04_train.sh`)
 
 | Setting | Value | Why |
 |---|---|---|
-| Base model | `Lykon/dreamshaper-8` | SD 1.5 architecture, much better at stylized cartoons than plain SD 1.5 |
+| Base model | `Lykon/dreamshaper-8` | SD 1.5 architecture|
 | Trigger token | `bgotchi` | rare token the LoRA binds to the character |
 | Variant method | inpainting, face oval (0.45, 0.45, 0.70 x 0.40), strength 1.0, guidance 11 (sleepy: 10) | keeps the body identical, changes only the expression (img2img barely changed faces) |
 | LoRA | rank 16, alpha 16, attention q/k/v/out | standard capacity; cross-attention is where text conditions the image |
@@ -164,8 +149,7 @@ Those four images were chosen from the LoRA's outputs (stage 7). See the top-lev
 ## Limitations
 
 4 training images per mood on one identical body (low diversity); 10 evaluation images per mood (noisy per-mood
-scores); zero-shot CLIP cannot separate happy from excited on this character; no human evaluation; development
-decisions used the first five evaluation seeds. See the report for details.
+scores); zero-shot CLIP cannot separate happy from excited on this character. See the report for details.
 
 ## Credits and licenses
 
@@ -173,5 +157,3 @@ decisions used the first five evaluation seeds. See the report for details.
 - Training script: [Hugging Face Diffusers](https://github.com/huggingface/diffusers) `examples/text_to_image/train_text_to_image_lora.py` (Apache 2.0).
 - Metrics follow DreamBooth (Ruiz et al., CVPR 2023); LoRA (Hu et al., ICLR 2022).
 - The character is an original design; no existing characters were named in prompts.
-
-Body by Samantha Reed, ICS 691C, University of Hawaiʻi at Mānoa.
